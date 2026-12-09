@@ -1,16 +1,149 @@
-## Hi there 👋
 
-<!--
-**hatif007/hatif007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Yoav Barel 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Junior DevOps Engineer Candidate</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Cloud Infrastructure | CI/CD | Kubernetes | Automation | GitOps
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to_Work-Junior_DevOps-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-Israel-blue?style=for-the-badge" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I am transitioning into DevOps Engineering, bringing a professional background in Oracle ERP Cloud implementation and approximately five years of Software Quality Assurance experience.
+
+Currently completing professional DevOps training at John Bryce in December 2026.
+
+My hands-on projects focus on:
+
+- CI/CD pipeline development and automation
+- Kubernetes infrastructure and container orchestration
+- Cloud infrastructure and Infrastructure as Code
+- GitOps and declarative deployments
+- Automated testing and security scanning
+- Monitoring, troubleshooting and observability
+- AI-powered business automation
+
+I am looking for my first professional DevOps opportunity, where I can contribute, learn and grow alongside experienced engineers.
+
+---
+
+## 🛠️ Technical Stack
+
+### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### Containers & Orchestration
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+
+### CI/CD & GitOps
+
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Programming & Scripting
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+
+### Monitoring & Security
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-Observability-orange?style=for-the-badge)
+![Trivy](https://img.shields.io/badge/Trivy-Security_Scanning-blue?style=for-the-badge)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [GitHub Actions Capstone](https://github.com/hatif007/devops-final-exam-actions) | Automated CI/CD, security scanning and release promotion | GitHub Actions, Docker, Python, Trivy |
+| [GitOps Capstone](https://github.com/hatif007/devops-final-exam-gitops) | Multi-environment declarative deployment | Kubernetes, Helm, Argo CD |
+| [Jenkins Capstone](https://github.com/hatif007/devops-final-exam) | Jenkins CI with dynamic Kubernetes build agents and automated DEV configuration updates | Jenkins, Docker, Kubernetes |
+| [GitOps Training](https://github.com/hatif007/devops-training-gitops) | Declarative deployments, health checks and Git-based rollback practice | Helm, Argo CD, GHCR |
+| [Terraform Project](https://github.com/hatif007/Terraform-Task) | AWS EC2 provisioning and infrastructure automation | AWS, Terraform, Docker |
+| [AI Agent Registry](https://github.com/hatif007/shalom-lamalka-agent-registry) | Personal business automation and multi-agent governance project | AI Agents, APIs, GitHub Actions |
+
+---
+
+## 🏗️ DevOps Capstone Architecture
+
+```mermaid
+flowchart TD
+    A["Application Source Code"] --> B["GitHub Actions CI"]
+    A --> C["Jenkins CI"]
+    B --> D["Testing and Security Scanning"]
+    C --> E["Kubernetes Build Agents"]
+    E --> F["Testing and Security Scanning"]
+    D --> G["Docker Hub"]
+    F --> G
+    B --> H["GitOps Repository"]
+    C --> H
+    H --> I["Helm and ApplicationSets"]
+    I --> J["Argo CD"]
+    J --> K["DEV"]
+    J --> L["QA"]
+    J --> M["PRD"]
+    G -.-> J
+```
+
+The capstone demonstrates two alternative CI implementations sharing a declarative GitOps repository.
+
+GitHub Actions includes automated environment promotion, while the Jenkins implementation automates CI, image publishing and DEV configuration updates.
+
+---
+
+## 🎓 Professional Background
+
+- DevOps Professional Training — John Bryce, 2026
+- Oracle ERP Cloud Implementation
+- Software Quality Assurance
+- Enterprise Systems
+- Technical Troubleshooting
+- SQL and Business Process Analysis
+
+---
+
+## 🎯 Career Goals
+
+Seeking Junior DevOps Engineer opportunities in Israel.
+
+Areas of interest:
+
+- Cloud Infrastructure
+- CI/CD Engineering
+- Kubernetes
+- Infrastructure Automation
+- GitOps
+- DevSecOps
+- Platform Engineering
+- Monitoring and Observability
+
+---
+
+<p align="center">
+  <b>Continuous Learning • Automation • Engineering Mindset</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile!
+</p>
