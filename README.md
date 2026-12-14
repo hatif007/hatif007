@@ -255,6 +255,89 @@ flowchart TD
 > This architecture represents a hands-on laboratory capstone. Jenkins automates DEV delivery, while GitHub Actions implements QA and PRD promotion. Manifest validation does not establish live QA health, and security scanning is not configured to block all vulnerability findings.
 
 ---
+## ☁️ Terraform & AWS Infrastructure Architecture
+
+```mermaid
+flowchart TD
+    A["Terraform Configuration"] --> B["Terraform Init"]
+    B --> C["Terraform Plan"]
+    C --> D["Terraform Apply"]
+
+    subgraph AWS["AWS Cloud Infrastructure"]
+        E["Existing VPC and Public Subnet"]
+        F["Security Group - Restricted Access"]
+        G["AWS SSH Key Pair"]
+        H["EC2 Instance - Ubuntu Linux"]
+
+        E --> H
+        F --> H
+        G --> H
+    end
+
+    D --> F
+    D --> G
+    D --> H
+
+    H --> I["Automated Bootstrap - remote-exec"]
+
+    I --> J["Docker Engine"]
+    I --> K["Docker Compose"]
+    I --> L["K3s Kubernetes"]
+
+    L --> M["Argo CD Installation"]
+    M --> N["Secure SSH Tunnel"]
+    N --> O["Argo CD Dashboard"]
+
+    H --> P["Terraform Outputs"]
+    J --> Q["Infrastructure Validation"]
+    K --> Q
+    L --> Q
+    O --> Q
+
+    Q --> R["6 Resources Provisioned"]
+    Q --> S["Docker Runtime Verified"]
+    Q --> T["7 of 7 Argo CD Pods Running"]
+
+    classDef terraform fill:#844FBA,color:#fff
+    classDef aws fill:#FF9900,color:#000
+    classDef docker fill:#2496ED,color:#fff
+    classDef kubernetes fill:#326CE5,color:#fff
+    classDef argo fill:#EF7B4D,color:#fff
+    classDef validation fill:#2E7D32,color:#fff
+
+    class A,B,C,D,I,P terraform
+    class E,F,G,H aws
+    class J,K docker
+    class L kubernetes
+    class M,N,O argo
+    class Q,R,S,T validation
+```
+
+### Engineering Highlights
+
+- Infrastructure as Code using Terraform.
+- AWS EC2 provisioning within an existing VPC.
+- Security Groups with restricted inbound access.
+- SSH key management and secure connectivity.
+- Automated Docker and Docker Compose installation.
+- K3s Kubernetes and Argo CD installation.
+- Infrastructure validation and Terraform outputs.
+
+### Documented Lab Results
+
+| Validation | Recorded Result |
+|---|---|
+| Terraform Resources | 6 Added |
+| SSH Connectivity | Verified |
+| Docker Runtime | Verified |
+| Docker Compose | Verified |
+| Argo CD Pods | 7/7 Running |
+
+[View Terraform Project](https://github.com/hatif007/Terraform-Task)
+
+> Historical laboratory results from November 16, 2026. These results do not represent current live infrastructure status.
+
+---
 
 
 ## 🎓 Professional Background
