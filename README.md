@@ -318,6 +318,114 @@ flowchart TD
 
 ---
 
+## 🤖 Shalom La Malka — AI Multi-Agent Architecture
+
+Independent Business Automation Project | 2026
+
+```mermaid
+flowchart TD
+    A["Business Owner"]
+    B["Human Approval and Governance"]
+    C["Growth Manager Agent"]
+
+    A --> B
+    B -.-> C
+
+    subgraph AGENTS["Specialized AI Agents"]
+        D["Data Agent"]
+        E["SEO Agent"]
+        F["Website and Conversion Agent"]
+    end
+
+    C -.-> D
+    C -.-> E
+    C -.-> F
+
+    G["MCP and API Integration Layer"]
+
+    D -.-> G
+    E -.-> G
+    F -.-> G
+
+    subgraph SOURCES["Business Data Sources"]
+        H["Wix eCommerce"]
+        I["Google Analytics 4"]
+        J["Google Search Console"]
+    end
+
+    G -.-> H
+    G -.-> I
+    G -.-> J
+
+    K["GitHub Agent Registry"]
+    L["Access Policies and Approval Gates"]
+    M["GitHub Actions CI Validation"]
+    N["Structured Reports and Audit Evidence"]
+    O["Authorized Slack Reporting"]
+    P["Evidence-Based Recommendations"]
+
+    D -.-> N
+    E -.-> N
+    F -.-> N
+
+    K --> L
+    K --> M
+    N -.-> K
+    N -.-> O
+    N -.-> C
+    C -.-> P
+    P -.-> A
+
+    classDef owner fill:#64748B,color:#fff
+    classDef governance fill:#2E7D32,color:#fff
+    classDef manager fill:#844FBA,color:#fff
+    classDef agents fill:#087F8C,color:#fff
+    classDef integration fill:#2563EB,color:#fff
+    classDef sources fill:#FF9900,color:#000
+    classDef github fill:#333333,color:#fff
+    classDef slack fill:#611F69,color:#fff
+
+    class A owner
+    class B,L governance
+    class C,P manager
+    class D,E,F agents
+    class G integration
+    class H,I,J sources
+    class K,M,N github
+    class O slack
+```
+
+### Engineering Highlights
+
+- Multi-Agent Architecture and AI Agent Configuration.
+- MCP Integrations and API-based Workflows.
+- Business Analytics and Automated Reporting Design.
+- GitHub-based Agent Registry and Version Control.
+- CI Validation and Synthetic Acceptance Testing.
+- Role-Based Access and Read-Only Governance.
+- Human-in-the-Loop Approval Gates.
+- Structured Evidence, Audit Trails and Reporting.
+- Integration Troubleshooting and Operational Validation.
+
+### Project Validation
+
+| Component | Status |
+|---|---|
+| Agent Registry Architecture | Documented |
+| GitHub Version Control | Implemented |
+| Registry CI Validation | Passed |
+| JSON Syntax Validation | Passed |
+| Synthetic Guard Tests | Passed |
+| Live Data Integrations | Partially Validated |
+| Full Autonomous Agent Orchestration | Not Fully Validated |
+
+[View AI Agent Registry](https://github.com/hatif007/shalom-lamalka-agent-registry)
+
+> Independent business automation project. The diagram represents the logical architecture and intended workflows. Full autonomous orchestration and end-to-end integration coverage remain subject to validation.
+
+---
+
+
 ## 🎓 Professional Background
 
 ### DevOps & Cloud Engineering
