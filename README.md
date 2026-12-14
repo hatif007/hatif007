@@ -240,21 +240,6 @@ flowchart TD
     class M,V,W gitops
     class X,Y,Z env
 ```
-
-### Engineering Highlights
-
-- Two alternative CI implementations: GitHub Actions and Jenkins.
-- Automated application testing, code analysis and vulnerability scanning.
-- Dynamic Kubernetes build agents in Jenkins.
-- Versioned Docker images and declarative GitOps configuration.
-- Automated QA and PRD promotion using GitHub Actions.
-- Helm validation, release integrity checks and structured reporting.
-- Argo CD automated reconciliation, self-healing and pruning.
-- PRD PostSync smoke testing and a separate manual E2E workflow.
-
-> This architecture represents a hands-on laboratory capstone. Jenkins automates DEV delivery, while GitHub Actions implements QA and PRD promotion. Manifest validation does not establish live QA health, and security scanning is not configured to block all vulnerability findings.
-
----
 ## ☁️ Terraform & AWS Infrastructure Architecture
 
 ```mermaid
@@ -311,6 +296,22 @@ flowchart TD
     class L kubernetes
     class M,N,O argo
     class Q,R,S,T validation
+
+### Engineering Highlights
+
+- Two alternative CI implementations: GitHub Actions and Jenkins.
+- Automated application testing, code analysis and vulnerability scanning.
+- Dynamic Kubernetes build agents in Jenkins.
+- Versioned Docker images and declarative GitOps configuration.
+- Automated QA and PRD promotion using GitHub Actions.
+- Helm validation, release integrity checks and structured reporting.
+- Argo CD automated reconciliation, self-healing and pruning.
+- PRD PostSync smoke testing and a separate manual E2E workflow.
+
+> This architecture represents a hands-on laboratory capstone. Jenkins automates DEV delivery, while GitHub Actions implements QA and PRD promotion. Manifest validation does not establish live QA health, and security scanning is not configured to block all vulnerability findings.
+
+---
+
 ```
 
 ### Engineering Highlights
