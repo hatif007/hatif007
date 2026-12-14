@@ -61,6 +61,9 @@ Currently seeking my first professional opportunity in DevOps, Cloud Operations,
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![K3s](https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
+![Minikube](https://img.shields.io/badge/Minikube-326CE5?style=for-the-badge)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### CI/CD & GitOps
 
@@ -68,6 +71,7 @@ Currently seeking my first professional opportunity in DevOps, Cloud Operations,
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker Hub](https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### Programming & Scripting
 
@@ -77,12 +81,57 @@ Currently seeking my first professional opportunity in DevOps, Cloud Operations,
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
-### Monitoring & Security
+### Monitoring & Observability
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-Observability-orange?style=for-the-badge)
-![Trivy](https://img.shields.io/badge/Trivy-Security_Scanning-blue?style=for-the-badge)
+![Loki](https://img.shields.io/badge/Loki-F5A623?style=for-the-badge)
+
+### DevSecOps & Quality Gates
+
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)
+![Bandit](https://img.shields.io/badge/Bandit-FFD43B?style=for-the-badge&logo=python&logoColor=black)
+![Flake8](https://img.shields.io/badge/Flake8-3776AB?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Kubeconform](https://img.shields.io/badge/Kubeconform-326CE5?style=for-the-badge)
+
+### Software QA & Testing
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![HP Quality Center](https://img.shields.io/badge/HP_Quality_Center-007D87?style=for-the-badge)
+![E2E Testing](https://img.shields.io/badge/E2E_Testing-2E7D32?style=for-the-badge)
+![Smoke Testing](https://img.shields.io/badge/Smoke_Testing-2E7D32?style=for-the-badge)
+![Regression Testing](https://img.shields.io/badge/Regression_Testing-2E7D32?style=for-the-badge)
+![Integration Testing](https://img.shields.io/badge/Integration_Testing-2E7D32?style=for-the-badge)
+![UAT](https://img.shields.io/badge/UAT-455A64?style=for-the-badge)
+
+### AI Agents & Automation
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-087F8C?style=for-the-badge)
+![Multi Agent](https://img.shields.io/badge/Multi_Agent_Workflows-7255B5?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-292929?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-52617B?style=for-the-badge)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-2563EB?style=for-the-badge)
+![Human in the Loop](https://img.shields.io/badge/Human_in_the_Loop-52617B?style=for-the-badge)
+
+### Enterprise Systems & Integration
+
+![Oracle ERP Cloud](https://img.shields.io/badge/Oracle_ERP_Cloud-C74634?style=for-the-badge&logo=oracle&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-00796B?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-444444?style=for-the-badge&logo=json&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-611F69?style=for-the-badge&logo=slack&logoColor=white)
+![System Integration](https://img.shields.io/badge/System_Integration-52617B?style=for-the-badge)
+
+### Deployment & Operations
+
+![Release Management](https://img.shields.io/badge/Release_Management-365DA8?style=for-the-badge)
+![Rollout Rollback](https://img.shields.io/badge/Rollout_%26_Rollback-317455?style=for-the-badge)
+![Health Checks](https://img.shields.io/badge/Health_Checks-317455?style=for-the-badge)
+![Troubleshooting](https://img.shields.io/badge/Troubleshooting-52617B?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Networking-365DA8?style=for-the-badge)
+
+---
+
 
 ---
 
