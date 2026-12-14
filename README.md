@@ -460,6 +460,16 @@ Dashed connections represent intended or conditionally authorized workflows, not
 | Enterprise Systems | Oracle ERP Cloud implementation, business processes, SQL and technical troubleshooting |
 | Software Quality Assurance | Approximately five years of professional QA experience, including functional, regression, integration and acceptance testing |
 | AI & Automation | Independent AI agent, MCP integration and workflow automation projects |
+### Software QA & Test Automation
+
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![HP Quality Center](https://img.shields.io/badge/HP_Quality_Center-007D87?style=for-the-badge)
+![E2E Testing](https://img.shields.io/badge/E2E_Testing-2E7D32?style=for-the-badge)
+![Regression Testing](https://img.shields.io/badge/Regression_Testing-2E7D32?style=for-the-badge)
+![Integration Testing](https://img.shields.io/badge/Integration_Testing-087F8C?style=for-the-badge)
+![Smoke Testing](https://img.shields.io/badge/Smoke_Testing-317455?style=for-the-badge)
+![UAT](https://img.shields.io/badge/UAT-455A64?style=for-the-badge)
 
 My professional background enables me to approach infrastructure and deployment challenges with a strong focus on quality, reliability, validation and business requirements.
 
