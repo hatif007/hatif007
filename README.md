@@ -354,20 +354,25 @@ flowchart TD
 
 ## 🎯 Career Goals
 
-Seeking Junior DevOps and related infrastructure and automation opportunities in Israel.
+Seeking my first professional opportunity in DevOps, infrastructure, deployment, or automation engineering, leveraging my professional background in enterprise systems and software quality assurance.
 
-Areas of interest:
+### Open to Opportunities
 
-- Cloud Infrastructure
-- CI/CD Engineering
-- Kubernetes
-- Infrastructure Automation
-- GitOps
-- DevSecOps
-- Platform Engineering
-- Monitoring and Observability
-- Deployment Engineering and Build & Release
-- Cloud Operations and Systems Integration
+- Junior DevOps Engineer
+- Cloud Operations Engineer
+- Deployment Engineer
+- Build & Release Engineer
+- Infrastructure Automation Engineer
+- Technical Operations Engineer
+- Junior Platform Engineer
+- Systems Integration Engineer
+- QA Infrastructure Engineer
+- AI Agent Integration & Automation
+
+📍 Israel | On-site · Hybrid · Remote
+
+---
+
 
 ---
 
