@@ -25,21 +25,26 @@
 
 ## 👨‍💻 About Me
 
-I am transitioning into DevOps Engineering, bringing a professional background in Oracle ERP Cloud implementation and approximately five years of Software Quality Assurance experience.
+I am transitioning into DevOps Engineering, bringing over seven years of professional experience in enterprise systems, Oracle ERP Cloud implementation, and Software Quality Assurance.
 
-Currently completing professional DevOps training at John Bryce in December 2026.
+Currently completing professional DevOps training at John Bryce in December 2026, with hands-on projects focused on:
 
-My hands-on projects focus on:
+- ☁️ Cloud Infrastructure & Infrastructure as Code
+- 🐳 Docker, Kubernetes & Container Orchestration
+- 🔄 CI/CD Pipeline Development & GitOps
+- 🚀 Deployment Automation & Release Management
+- 🧪 End-to-End Testing, Smoke Testing & Quality Gates
+- 🔒 Security Scanning & Automated Validation
+- 📊 Monitoring, Logging & Troubleshooting
+- 🤖 AI Agents, MCP Integrations & Workflow Automation
+- 🔗 Enterprise Systems & API Integration
 
-- CI/CD pipeline development and automation
-- Kubernetes infrastructure and container orchestration
-- Cloud infrastructure and Infrastructure as Code
-- GitOps and declarative deployments
-- Automated testing and security scanning
-- Monitoring, troubleshooting and observability
-- AI-powered business automation
+I combine my professional background with practical DevOps training and independent automation projects.
 
-I am looking for my first professional DevOps opportunity, where I can contribute, learn and grow alongside experienced engineers.
+Currently seeking my first professional opportunity in DevOps, Cloud Operations, Deployment Engineering, Infrastructure Automation, or related technical roles.
+
+---
+
 
 ---
 
