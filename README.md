@@ -1,6 +1,6 @@
 
  
-<h1 align="center">Hi, I'm Yoav Barel 👋</h1>
+<h1 align="center">Hi I'm Yoav Barel 👋</h1>
 
 <h3 align="center">
   Junior DevOps Engineer | Cloud & Automation
