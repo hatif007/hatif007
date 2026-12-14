@@ -43,16 +43,30 @@ I combine a quality-driven engineering mindset with practical infrastructure and
 
 ## 🚀 Featured Projects
 
-### 🔄 DevOps Capstone — CI/CD & GitOps
+### 🔄 DevOps Capstone — CI/CD, GitOps & Test Automation
 
 <p>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?logo=argo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pytest-087F8C?logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/QA_Automation-2E7D32" />
+  <img src="https://img.shields.io/badge/DevSecOps-844FBA" />
+  <img src="https://img.shields.io/badge/E2E_Testing-2E7D32" />
 </p>
 
-A multi-environment software delivery project demonstrating two alternative CI implementations and declarative Kubernetes deployment.
+A multi-environment software delivery project integrating automated CI/CD pipelines, software quality assurance, security scanning, release validation and declarative Kubernetes deployment.
+
+**Automated Testing & Validation:**
+- Application Testing — Pytest
+- Code Quality — Flake8
+- Static Security Analysis — Bandit
+- Container Security Scanning — Trivy
+- Kubernetes Manifest Validation — Helm & Kubeconform
+- PRD PostSync Smoke Testing
+- Manually Triggered End-to-End (E2E) Validation
+
 
 | Repository | Engineering Capabilities |
 |---|---|
