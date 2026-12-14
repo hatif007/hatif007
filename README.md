@@ -1,29 +1,25 @@
 <h1 align="center">Hi, I'm Yoav Barel 👋</h1>
 
-<h3 align="center">
-  Junior DevOps Engineer | Cloud Infrastructure | CI/CD & Automation
-</h3>
+<h3 align="center">Junior DevOps Engineer</h3>
 
 <p align="center">
-  <b>7+ Years of Enterprise Systems & Software QA Experience</b>
+  <b>Cloud Infrastructure · CI/CD · GitOps · Test Automation</b>
 </p>
 
 <p align="center">
-  Kubernetes • Terraform • GitOps • DevSecOps • Test Automation • AI Agents
+  7+ Years of Enterprise Systems & Software QA Experience
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to_Work-Available-2E7D32?style=for-the-badge" alt="Open to Work" />
   <img src="https://img.shields.io/badge/Location-Israel-2563EB?style=for-the-badge" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-DevOps-844FBA?style=for-the-badge" alt="Focus" />
 </p>
 
 <p align="center">
-  <a href="#-about-me">About</a> •
-  <a href="#-featured-projects">Projects</a> •
-  <a href="#-technical-stack">Technical Stack</a> •
-  <a href="#-skills-matrix">Skills Matrix</a> •
-  <a href="#-engineering-architecture">Architecture</a> •
+  <a href="#-featured-projects">Projects</a> ·
+  <a href="#-engineering-case-studies">Case Studies</a> ·
+  <a href="#-technical-stack">Skills</a> ·
+  <a href="#-engineering-architecture">Architecture</a> ·
   <a href="#-professional-background">Experience</a>
 </p>
 
@@ -31,144 +27,153 @@
 
 ## 👨‍💻 About Me
 
-I am transitioning into DevOps Engineering, bringing over seven years of professional experience in enterprise systems, Oracle ERP Cloud implementation, and Software Quality Assurance.
+Transitioning into DevOps Engineering with over seven years of professional experience in enterprise systems, Oracle ERP Cloud implementation, and Software Quality Assurance, including approximately five years in QA.
 
-🎓 Completing professional DevOps training at John Bryce in December 2026.
+Completing professional DevOps training at **John Bryce — December 2026**, with hands-on projects in AWS, Terraform, Kubernetes, CI/CD, GitOps, and automated validation.
 
-My hands-on projects focus on:
+My focus is on building reliable software delivery workflows by combining infrastructure automation, software quality, technical troubleshooting, and systems integration.
 
-- ☁️ Cloud Infrastructure & Terraform
-- 🐳 Kubernetes & Container Orchestration
-- 🔄 CI/CD, GitOps & Deployment Automation
-- 🧪 Software QA, Automated Testing & Release Validation
-- 🛡️ DevSecOps & Security Scanning
-- 📊 Monitoring, Observability & Troubleshooting
-- 🤖 AI Agents, MCP & Workflow Automation
-- 🔗 Enterprise Systems & API Integration
+---
 
-I combine a quality-driven engineering mindset with practical infrastructure and deployment projects, alongside independent AI automation initiatives.
+## 📊 Engineering Evidence
 
-> **My engineering approach:** Automate repetitive processes, validate changes, maintain traceability, and build reliable deployment workflows.
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h2>2</h2>
+      <b>CI Implementations</b><br />
+      GitHub Actions & Jenkins
+    </td>
+    <td align="center" width="25%">
+      <h2>3</h2>
+      <b>Environments</b><br />
+      DEV · QA · PRD
+    </td>
+    <td align="center" width="25%">
+      <h2>6</h2>
+      <b>Terraform Resources</b><br />
+      Documented provisioning
+    </td>
+    <td align="center" width="25%">
+      <h2>7/7</h2>
+      <b>Argo CD Pods</b><br />
+      Observed running in AWS lab
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/hatif007/devops-final-exam-actions/blob/dev/.github/workflows/flask-ci.yaml"><b>CI Pipeline</b></a> ·
+  <a href="https://github.com/hatif007/devops-final-exam/blob/dev/Jenkinsfile"><b>Jenkinsfile</b></a> ·
+  <a href="https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/qa-tests.yaml"><b>QA Workflow</b></a> ·
+  <a href="https://github.com/hatif007/Terraform-Task"><b>Infrastructure Evidence</b></a>
+</p>
+
+*Documented training and laboratory evidence, not production performance metrics.*
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔄 DevOps Capstone — CI/CD, GitOps & Test Automation
+### 01 — DevOps Capstone | CI/CD, GitOps & Test Automation
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?logo=argo&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
-![QA Automation](https://img.shields.io/badge/QA_Automation-2E7D32)
-![DevSecOps](https://img.shields.io/badge/DevSecOps-844FBA)
-![E2E Testing](https://img.shields.io/badge/E2E_Testing-087F8C)
+An automated software delivery architecture with two alternative CI implementations and declarative Kubernetes deployment across DEV, QA and PRD.
 
-A multi-environment software delivery project integrating automated CI/CD pipelines, software quality assurance, security scanning, release validation, and declarative Kubernetes deployment.
-
-| Repository | Engineering Capabilities |
+| Repository | Engineering Focus |
 |---|---|
-| [GitHub Actions Capstone](https://github.com/hatif007/devops-final-exam-actions) | Automated CI/CD, application testing, image artifacts, security scanning, QA validation and PRD promotion |
-| [GitOps Capstone](https://github.com/hatif007/devops-final-exam-gitops) | Kubernetes, Helm, ApplicationSet, DEV/QA/PRD configuration and Argo CD reconciliation |
-| [Jenkins Capstone](https://github.com/hatif007/devops-final-exam) | Dynamic Kubernetes build agents, automated testing, Docker builds and DEV GitOps updates |
+| [GitHub Actions Capstone](https://github.com/hatif007/devops-final-exam-actions) | CI/CD, parallel quality checks, Docker artifacts, security scanning and automated release promotion |
+| [GitOps Capstone](https://github.com/hatif007/devops-final-exam-gitops) | Kubernetes, Helm, ApplicationSet, environment configuration and Argo CD |
+| [Jenkins Capstone](https://github.com/hatif007/devops-final-exam/tree/dev) | Dynamic Kubernetes build agents, automated testing, Docker builds and DEV configuration updates |
 
-**Automated Testing & Validation**
+**Testing and release validation**
 
-| Tool / Method | Purpose |
-|---|---|
-| Pytest | Automated application testing |
-| Flake8 | Python code quality |
-| Bandit | Static security analysis |
-| Trivy | Container vulnerability scanning |
-| Helm Lint | Helm chart validation |
-| Kubeconform | Kubernetes manifest validation |
-| PostSync Smoke Test | PRD HTTP verification |
-| Manual E2E Workflow | Rollout and endpoint validation |
+- Pytest application tests, Flake8 linting and Bandit security analysis.
+- Trivy container vulnerability scanning.
+- Helm linting, template rendering and Kubeconform validation.
+- QA image-tag verification before PRD promotion.
+- PRD PostSync HTTP smoke testing and separate manually triggered E2E validation.
 
-**Engineering highlights:** Quality gates, release integrity checks, versioned images, environment promotion, structured reporting and automated deployment configuration.
+**Explore:** [CI Workflow](https://github.com/hatif007/devops-final-exam-actions/blob/dev/.github/workflows/flask-ci.yaml) · [Promotion Workflow](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/cd-promotion.yaml) · [QA Workflow](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/qa-tests.yaml)
+
+### 02 — Terraform | AWS Infrastructure Automation
+
+Automated provisioning of an AWS EC2 engineering environment using Terraform, restricted Security Groups, SSH authentication and automated software installation.
+
+**Documented results:** Six resources provisioned, Docker and Docker Compose verified, K3s installed, and seven Argo CD pods observed running.
+
+**Stack:** AWS · Terraform · Linux · Docker · K3s · Argo CD
+
+[**Explore project →**](https://github.com/hatif007/Terraform-Task)
+
+### 03 — GitOps | Deployment & Rollback
+
+Practical deployment and recovery project demonstrating Helm, Argo CD, environment configuration, health checks and Git-based rollback.
+
+**Stack:** Kubernetes · Helm · Argo CD · Git · GHCR
+
+[**Explore project →**](https://github.com/hatif007/devops-training-gitops)
+
+### 04 — Shalom La Malka | AI Agent Automation
+
+Independent business automation project designed around specialized AI agents, MCP integrations, analytics and human approval boundaries.
+
+- Data, SEO, Website and Growth Manager agent architecture.
+- Version-controlled agent registry, structured reports and audit evidence.
+- Read-only access policies, CI validation and synthetic guard tests.
+
+**Validation:** Registry CI and synthetic guard tests passed. Live integrations are partially validated; full autonomous orchestration remains subject to validation.
+
+**Stack:** AI Agents · MCP · REST APIs · GitHub Actions · Wix · GA4 · Search Console · Slack
+
+[**Explore project →**](https://github.com/hatif007/shalom-lamalka-agent-registry)
 
 ---
 
-### ☁️ Terraform — AWS Infrastructure Automation
+## 🔍 Engineering Case Studies
 
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![K3s](https://img.shields.io/badge/K3s-FFC61C?logo=k3s&logoColor=black)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?logo=argo&logoColor=white)
+### 01 — Release Integrity
 
-Automated AWS EC2 provisioning using Terraform, restricted network access, SSH key management, automated Docker installation and a K3s Kubernetes environment with Argo CD.
+**Challenge:** Prevent incorrect application image promotion to PRD.
 
-| Documented Lab Result | Outcome |
-|---|---|
-| Terraform Resources | 6 Added |
-| SSH Connectivity | Verified |
-| Docker Engine | Installed and verified |
-| Docker Compose | Installed and verified |
-| K3s Service | Active |
-| Argo CD Pods | 7/7 Running |
+**Implementation:** Validate QA manifests, record the tested image tag, compare it with the promotion candidate, and recheck the QA tag before updating PRD configuration.
 
-[**Explore Terraform Project →**](https://github.com/hatif007/Terraform-Task)
+**Engineering value:** Version-aware release controls and traceable promotion decisions.
 
-*Historical laboratory results recorded on November 16, 2026.*
+[View promotion implementation →](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/cd-promotion.yaml)
 
----
+### 02 — GitOps Recovery
 
-### 🤖 Shalom La Malka — AI Agent Automation
+**Challenge:** Restore a previously selected application version through Git.
 
-![AI Agents](https://img.shields.io/badge/AI_Agents-087F8C)
-![MCP](https://img.shields.io/badge/MCP-333333)
-![API Integration](https://img.shields.io/badge/API_Integration-2563EB)
-![Governance](https://img.shields.io/badge/Governance-2E7D32)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-611F69?logo=slack&logoColor=white)
+**Implementation:** Revert the configuration change to restore the image tag from `jenkins-17` to `jenkins-25`, allowing Argo CD to reconcile the desired state.
 
-An independent business automation project designed around specialized AI agents, MCP integrations, analytics, structured reporting and human approval boundaries.
+**Engineering value:** Auditable, version-controlled recovery instead of undocumented manual configuration changes.
 
-- Multi-agent architecture for Data, SEO and Website analysis.
-- Growth Manager coordination design.
-- MCP and API integrations.
-- GitHub-based agent registry and version-controlled governance.
-- CI validation and synthetic acceptance testing.
-- Structured reports, audit evidence and traceability.
-- Read-only access policies and human approval gates.
-- Wix, Google Analytics 4, Google Search Console and Slack integrations within defined access boundaries.
+[View rollback project →](https://github.com/hatif007/devops-training-gitops)
 
-**Validation status:** Registry CI and synthetic guard tests passed. Live integrations are partially validated; full autonomous orchestration remains subject to validation.
+*The configuration rollback is documented; successful live reconciliation requires separate verification.*
 
-[**Explore AI Agent Registry →**](https://github.com/hatif007/shalom-lamalka-agent-registry)
+### 03 — Automated Cloud Provisioning
 
----
+**Challenge:** Provision and configure an AWS engineering environment without manually installing every component.
 
-### 🚀 GitOps Training — Deployment & Rollback
+**Implementation:** Terraform-based EC2 provisioning, restricted network access and automated SSH bootstrap using `remote-exec`.
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?logo=argo&logoColor=white)
-![GHCR](https://img.shields.io/badge/GHCR-181717?logo=github&logoColor=white)
+**Recorded outcome:** Six resources provisioned, Docker runtime verified, and seven Argo CD pods observed running.
 
-A separate practical project focused on declarative deployment, application health checks and Git-based rollback.
-
-- Helm-based application deployment.
-- Argo CD reconciliation.
-- Self-Healing and Prune configuration.
-- Git-based rollback practice.
-- Application health verification.
-
-[**Explore GitOps Training →**](https://github.com/hatif007/devops-training-gitops)
+[View infrastructure implementation →](https://github.com/hatif007/Terraform-Task)
 
 ---
 
 ## 🛠️ Technical Stack
 
-### ☁️ Cloud & Infrastructure
+### Cloud & Infrastructure
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### 🐳 Containers, CI/CD & GitOps
+### Containers, CI/CD & GitOps
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -178,79 +183,58 @@ A separate practical project focused on declarative deployment, application heal
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 💻 Programming & Automation
+### Scripting & Automation
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
-### 📊 Monitoring & Observability
+### Monitoring & Security
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Loki](https://img.shields.io/badge/Loki-F5A623?style=for-the-badge)
-
-### 🛡️ DevSecOps & Quality Gates
-
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)
-![Bandit](https://img.shields.io/badge/Bandit-FFD43B?style=for-the-badge&logo=python&logoColor=black)
-![Flake8](https://img.shields.io/badge/Flake8-3776AB?style=for-the-badge)
-![Kubeconform](https://img.shields.io/badge/Kubeconform-326CE5?style=for-the-badge)
 
-### 🧪 Software QA & Test Automation
+### Software QA & Test Automation
 
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![HP Quality Center](https://img.shields.io/badge/HP_Quality_Center-007D87?style=for-the-badge)
-![E2E Testing](https://img.shields.io/badge/E2E_Testing-2E7D32?style=for-the-badge)
-![Regression Testing](https://img.shields.io/badge/Regression_Testing-2E7D32?style=for-the-badge)
-![Integration Testing](https://img.shields.io/badge/Integration_Testing-087F8C?style=for-the-badge)
-![Smoke Testing](https://img.shields.io/badge/Smoke_Testing-317455?style=for-the-badge)
-![Acceptance Testing](https://img.shields.io/badge/Acceptance_Testing-455A64?style=for-the-badge)
-![UAT](https://img.shields.io/badge/UAT-455A64?style=for-the-badge)
 
-### 🤖 AI Agents & Intelligent Automation
+**Professional QA:** Functional, Regression, Integration, E2E, Smoke, Acceptance Testing and UAT.
 
-![AI Agents](https://img.shields.io/badge/AI_Agents-087F8C?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-292929?style=for-the-badge)
-![Multi Agent Workflows](https://img.shields.io/badge/Multi_Agent_Workflows-7255B5?style=for-the-badge)
-![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-2563EB?style=for-the-badge)
+**Test automation:** Pytest, CI/CD test integration, automated smoke tests and release validation.
 
-### 🔗 Enterprise Systems & Integration
+### Enterprise Systems & AI Integration
 
 ![Oracle ERP Cloud](https://img.shields.io/badge/Oracle_ERP_Cloud-C74634?style=for-the-badge&logo=oracle&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-00796B?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-444444?style=for-the-badge&logo=json&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-611F69?style=for-the-badge&logo=slack&logoColor=white)
-
----
-
-## 📋 Skills Matrix
+![MCP](https://img.shields.io/badge/MCP-292929?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-087F8C?style=for-the-badge)
 
 <details>
-<summary><b>View complete engineering competencies and practical skills</b></summary>
+<summary><b>View complete skills matrix</b></summary>
 
-<br>
+<br />
 
 | Domain | Practical Skills |
 |---|---|
-| ☁️ Infrastructure & IaC | AWS EC2, Terraform, VPC, Security Groups, SSH |
-| 🐳 Containers | Docker, K3s, Minikube, Docker Compose, Docker Hub, GHCR |
-| 🔄 CI/CD & GitOps | Jenkins, GitHub Actions, Pipeline Automation, Quality Gates, Release Promotion |
-| 🚀 Deployment Engineering | Kubernetes, Helm, Argo CD, ApplicationSet, Rollout, Rollback, Health Checks |
-| 🛡️ DevSecOps | Bandit, Trivy, Credential Management, Security Scanning |
-| ⚙️ Automated Validation | Pytest, Flake8, Kubeconform, Helm Lint, Manifest Validation |
-| 🧪 Professional QA | Functional Testing, Regression Testing, Integration Testing, E2E Testing, Smoke Testing |
-| 🤖 Test Automation | Automated Application Tests, CI/CD Test Integration, Automated Smoke Tests |
-| ✅ Acceptance & Release Testing | UAT, Acceptance Testing, Release Validation, Release Readiness |
-| 📋 Test Management | Jira, HP Quality Center, STP, STD, STR, Test Execution, Defect Management |
-| 📊 Monitoring & Observability | Prometheus, Grafana, Loki, Metrics, Log Analysis, Health Monitoring |
-| 🤖 AI Agents & Automation | MCP, Multi-Agent Workflows, Prompt Engineering, Human Approval Gates |
-| 🔗 Enterprise Integration | Oracle ERP Cloud, REST APIs, JSON, SQL, OTBI, Smart View |
-| 🐧 Systems & Networking | Linux, SSH, HTTP/HTTPS, Ingress, Load Balancing |
-| 💻 Technical Operations | Troubleshooting, PowerShell, Bash, Python, Technical Documentation |
+| Infrastructure & IaC | AWS EC2, Terraform, VPC, Security Groups, SSH |
+| Containers | Docker, K3s, Minikube, Docker Compose, Docker Hub, GHCR |
+| CI/CD & GitOps | Jenkins, GitHub Actions, Pipeline Automation, Release Promotion, Quality Gates |
+| Deployment Engineering | Kubernetes, Helm, Argo CD, ApplicationSet, Rollout, Rollback |
+| Networking | Linux, SSH, HTTP/HTTPS, Ingress, Load Balancing |
+| DevSecOps | Trivy, Bandit, Credential Management, Security Scanning |
+| Automated Validation | Pytest, Flake8, Kubeconform, Helm Lint, Manifest Validation |
+| Software QA | Functional, Regression, Integration, E2E and Smoke Testing |
+| Acceptance Testing | Acceptance Testing, UAT, Release Readiness and Validation |
+| Test Management | Jira, HP Quality Center, STP, STD, STR, Defect Management |
+| Monitoring | Prometheus, Grafana, Loki, Metrics, Logs, Health Checks |
+| AI Automation | MCP, Multi-Agent Workflows, Prompt Engineering, Human Approval Gates |
+| Enterprise Integration | Oracle ERP Cloud, REST APIs, JSON, SQL, OTBI, Smart View |
+| Technical Operations | Python, Bash, PowerShell, YAML, Troubleshooting, Technical Documentation |
 
 </details>
 
@@ -258,281 +242,163 @@ A separate practical project focused on declarative deployment, application heal
 
 ## 🏗️ Engineering Architecture
 
-### 🔄 CI/CD & GitOps — DevOps Capstone
+### CI/CD & GitOps — Delivery Architecture
 
 ```mermaid
 flowchart TD
-    A["Flask Application - GitHub"]
+    A["Application Source Code"]
 
-    subgraph GHA["GitHub Actions CI"]
-        B["PR or Push to DEV"]
-        C["Pytest / Flake8 / Bandit"]
-        D["Docker Build and Artifact"]
-        E["Trivy Security Scan"]
-        F{"Push to DEV?"}
+    A --> B["GitHub Actions"]
+    A --> C["Jenkins - Kubernetes Agents"]
 
-        B --> C --> D --> E --> F
-        F -->|No| G["PR Validation Only"]
-    end
+    B --> D["Pytest / Flake8 / Bandit"]
+    C --> E["Application Tests and Code Analysis"]
 
-    subgraph JEN["Jenkins CI"]
-        H["Jenkins Pipeline"]
-        I["Dynamic Kubernetes Agents"]
-        J["Pytest / Flake8 / Bandit"]
-        K["Docker Build"]
-        L["Trivy Security Scan"]
+    D --> F["Docker Build / Artifact / Trivy"]
+    E --> G["Docker Build / Trivy"]
 
-        H --> I --> J --> K --> L
-    end
+    F --> H{"DEV Push?"}
+    H -->|No| I["PR Validation Only"]
+    H -->|Yes| J["Publish Image and Update DEV"]
 
-    A --> B
-    A --> H
+    G --> K["Publish Image and Update DEV Only"]
 
-    F -->|Yes| M["Publish Image and Update DEV Tag"]
-    L --> N["Publish Image and Update DEV Tag Only"]
+    J --> L["QA Promotion"]
+    L --> M["Helm and Kubeconform Validation"]
+    M --> N{"QA and Tag Checks Passed?"}
+    N -->|Yes| O["Recheck Tag and Update PRD"]
+    N -->|No| P["Stop PRD Promotion"]
 
-    M --> O["GitOps Repository"]
-    N --> O
-
-    M --> P["QA Promotion"]
-    P --> Q["Update QA Image Tag"]
-    Q --> O
-    Q --> R["Helm Lint / Template / Kubeconform"]
-
-    R --> S{"QA Passed and Tag Matches?"}
-    S -->|No| T["Stop PRD Promotion"]
-    S -->|Yes| U["Recheck QA Tag and Update PRD"]
-    U --> O
-
-    R -.-> V["JSON Reports and Slack"]
-
-    O --> W["Helm Chart and ApplicationSet"]
-    W --> X["Argo CD - Auto Sync / Self-Heal / Prune"]
-
-    X --> Y["DEV Environment"]
-    X --> Z["QA Environment"]
-    X --> AA["PRD Environment"]
-
-    AA --> AB["PostSync HTTP Smoke Test"]
-    AC["Manual Workflow Dispatch"] --> AD["PRD E2E Validation"]
-    AD -.-> AA
-
-    classDef actions fill:#2088FF,color:#fff
-    classDef jenkins fill:#D24939,color:#fff
-    classDef quality fill:#2E7D32,color:#fff
-    classDef registry fill:#2496ED,color:#fff
-    classDef gitops fill:#EF7B4D,color:#fff
-    classDef env fill:#326CE5,color:#fff
-    classDef reporting fill:#64748B,color:#fff
-
-    class B,C,D,E,F,G actions
-    class H,I,J,K,L jenkins
-    class R,S,T,U,AB,AD quality
-    class M,N registry
-    class O,W,X gitops
-    class Y,Z,AA env
-    class V,AC reporting
-```
-
-**Engineering focus**
-
-- Two alternative CI implementations.
-- Automated application testing and quality validation.
-- Container builds and security scanning.
-- Automated environment promotion.
-- Kubernetes and declarative GitOps deployment.
-- Release integrity and version checks.
-- PRD smoke testing and manual E2E validation.
-
-> Training architecture: Jenkins automates DEV delivery, while GitHub Actions implements QA and PRD promotion. Manifest validation is distinct from live endpoint testing. Security scanning is not configured to block every vulnerability finding.
-
-<details>
-<summary><b>☁️ View Terraform & AWS Infrastructure Architecture</b></summary>
-
-<br>
-
-```mermaid
-flowchart TD
-    A["Terraform Configuration"]
-    B["Terraform Init"]
-    C["Terraform Plan"]
-    D["Terraform Apply"]
-
-    A --> B --> C --> D
-
-    subgraph AWS["AWS Infrastructure"]
-        E["Existing VPC and Public Subnet"]
-        F["Restricted Security Group"]
-        G["AWS SSH Key Pair"]
-        H["EC2 Instance - Ubuntu"]
-
-        E --> H
-        F --> H
-        G --> H
-    end
-
-    D --> F
-    D --> G
-    D --> H
-
-    H --> I["Automated Bootstrap - remote-exec"]
-
-    I --> J["Docker Engine"]
-    I --> K["Docker Compose"]
-    I --> L["K3s Kubernetes"]
-
-    L --> M["Argo CD Installation"]
-    M --> N["Secure SSH Tunnel"]
-    N --> O["Argo CD Dashboard"]
-
-    H --> P["Terraform Outputs"]
-
-    J --> Q["Infrastructure Validation"]
+    J --> Q["GitOps Repository"]
     K --> Q
     L --> Q
     O --> Q
 
-    Q --> R["6 Resources Provisioned"]
-    Q --> S["Docker Runtime Verified"]
-    Q --> T["7 of 7 Argo CD Pods Running"]
+    Q --> R["Helm / ApplicationSet / Argo CD"]
+
+    R --> S["DEV"]
+    R --> T["QA"]
+    R --> U["PRD"]
+
+    U --> V["PostSync Smoke Test"]
+    W["Manual E2E Workflow"] -.-> U
+
+    classDef ci fill:#2088FF,color:#fff
+    classDef jenkins fill:#D24939,color:#fff
+    classDef quality fill:#2E7D32,color:#fff
+    classDef gitops fill:#C75B32,color:#fff
+    classDef env fill:#326CE5,color:#fff
+
+    class B,D,F,H ci
+    class C,E,G jenkins
+    class M,N,P,V,W quality
+    class Q,R gitops
+    class S,T,U env
+```
+
+**Implementation boundaries:** Jenkins automates DEV delivery. GitHub Actions implements QA and PRD promotion. QA manifest validation does not establish live application health. Manual PRD E2E validation is separate from automated promotion.
+
+The GitHub Actions Trivy policy blocks matching critical findings, while Jenkins uses non-blocking handling for selected quality and security checks.
+
+<details>
+<summary><b>☁️ Terraform & AWS Infrastructure Architecture</b></summary>
+
+<br />
+
+```mermaid
+flowchart TD
+    A["Terraform Configuration"]
+    A --> B["Init / Plan / Apply"]
+
+    B --> C["Security Group"]
+    B --> D["AWS SSH Key Pair"]
+    B --> E["EC2 Ubuntu Instance"]
+
+    F["Existing VPC and Subnet"] --> E
+    C --> E
+    D --> E
+
+    E --> G["Automated SSH Bootstrap"]
+    G --> H["Docker and Docker Compose"]
+    G --> I["K3s Kubernetes"]
+
+    I --> J["Argo CD"]
+    J --> K["Secure SSH Tunnel"]
+
+    H --> L["Runtime Validation"]
+    K --> L
 
     classDef terraform fill:#844FBA,color:#fff
     classDef aws fill:#FF9900,color:#000
     classDef docker fill:#2496ED,color:#fff
-    classDef kubernetes fill:#326CE5,color:#fff
-    classDef argo fill:#EF7B4D,color:#fff
+    classDef kube fill:#326CE5,color:#fff
     classDef validation fill:#2E7D32,color:#fff
 
-    class A,B,C,D,I,P terraform
-    class E,F,G,H aws
-    class J,K docker
-    class L kubernetes
-    class M,N,O argo
-    class Q,R,S,T validation
+    class A,B,G terraform
+    class C,D,E,F aws
+    class H docker
+    class I,J,K kube
+    class L validation
 ```
 
-### Engineering Highlights
+Historical lab evidence recorded on November 16, 2026. Six resources were provisioned and seven Argo CD pods were observed running.
 
-- Infrastructure as Code using Terraform.
-- AWS EC2 provisioning.
-- Existing VPC and restricted Security Groups.
-- SSH key management.
-- Automated Docker and Docker Compose installation.
-- K3s Kubernetes and Argo CD setup.
-- Infrastructure and runtime validation.
-
-Historical laboratory results were recorded on November 16, 2026, and do not represent current infrastructure status.
-
-[View Terraform Implementation](https://github.com/hatif007/Terraform-Task)
+[View infrastructure project](https://github.com/hatif007/Terraform-Task)
 
 </details>
 
 <details>
-<summary><b>🤖 View Shalom La Malka AI Multi-Agent Architecture</b></summary>
+<summary><b>🤖 Shalom La Malka — AI Multi-Agent Architecture</b></summary>
 
-<br>
+<br />
 
 ```mermaid
 flowchart TD
     A["Business Owner"]
-    B["Human Approval and Governance"]
-    C["Growth Manager Agent"]
+    A --> B["Human Approval and Governance"]
+    B -.-> C["Growth Manager"]
 
-    A --> B
-    B -.-> C
+    C -.-> D["Data Agent"]
+    C -.-> E["SEO Agent"]
+    C -.-> F["Website Agent"]
 
-    subgraph AGENTS["Specialized AI Agents"]
-        D["Data Agent"]
-        E["SEO Agent"]
-        F["Website and Conversion Agent"]
-    end
-
-    C -.-> D
-    C -.-> E
-    C -.-> F
-
-    G["MCP and API Integration Layer"]
-
-    D -.-> G
+    D -.-> G["MCP and API Integrations"]
     E -.-> G
     F -.-> G
 
-    subgraph SOURCES["Business Data Sources"]
-        H["Wix eCommerce"]
-        I["Google Analytics 4"]
-        J["Google Search Console"]
-    end
+    G -.-> H["Wix / GA4 / Search Console"]
 
-    G -.-> H
-    G -.-> I
-    G -.-> J
+    D -.-> I["Structured Reports"]
+    E -.-> I
+    F -.-> I
 
-    K["GitHub Agent Registry"]
-    L["Access Policies and Approval Gates"]
-    M["GitHub Actions CI Validation"]
-    N["Structured Reports and Audit Evidence"]
-    O["Authorized Slack Reporting"]
-    P["Evidence-Based Recommendations"]
+    I -.-> J["GitHub Agent Registry"]
+    J --> K["CI and Synthetic Validation"]
+    J --> L["Access Policies"]
 
-    D -.-> N
-    E -.-> N
-    F -.-> N
+    I -.-> M["Authorized Slack Reporting"]
+    I -.-> C
+    C -.-> N["Evidence-Based Recommendations"]
+    N -.-> A
 
-    K --> L
-    K --> M
-
-    N -.-> K
-    N -.-> O
-    N -.-> C
-
-    C -.-> P
-    P -.-> A
-
-    classDef owner fill:#64748B,color:#fff
     classDef governance fill:#2E7D32,color:#fff
     classDef manager fill:#844FBA,color:#fff
     classDef agents fill:#087F8C,color:#fff
     classDef integration fill:#2563EB,color:#fff
-    classDef sources fill:#FF9900,color:#000
-    classDef github fill:#333333,color:#fff
-    classDef slack fill:#611F69,color:#fff
+    classDef registry fill:#333333,color:#fff
 
-    class A owner
-    class B,L governance
-    class C,P manager
+    class A,B,L governance
+    class C,N manager
     class D,E,F agents
-    class G integration
-    class H,I,J sources
-    class K,M,N github
-    class O slack
+    class G,H,M integration
+    class I,J,K registry
 ```
 
-### Engineering Highlights
+**Verified registry evidence:** CI passed, JSON syntax checks passed, and synthetic guard tests passed.
 
-- Independent multi-agent architecture.
-- AI agent implementation and configuration.
-- MCP and API integration.
-- Version-controlled agent governance.
-- Human-in-the-Loop approval gates.
-- Read-only access boundaries.
-- Structured reporting and audit evidence.
-- Synthetic acceptance testing.
+Dashed connections represent designed or conditionally authorized workflows. Full autonomous execution has not been independently validated.
 
-### Project Validation
-
-| Component | Status |
-|---|---|
-| Agent Registry Architecture | Documented |
-| GitHub Version Control | Implemented |
-| Registry CI Validation | Passed |
-| JSON Syntax Validation | Passed |
-| Synthetic Guard Tests | Passed |
-| Live Data Integrations | Partially Validated |
-| Full Autonomous Orchestration | Not Fully Validated |
-
-Dashed connections represent intended or conditionally authorized workflows rather than verified autonomous execution.
-
-[View AI Agent Registry](https://github.com/hatif007/shalom-lamalka-agent-registry)
+[View agent registry](https://github.com/hatif007/shalom-lamalka-agent-registry)
 
 </details>
 
@@ -540,81 +406,24 @@ Dashed connections represent intended or conditionally authorized workflows rath
 
 ## 🎓 Professional Background
 
-### DevOps & Cloud Engineering
-
-- DevOps Professional Training — John Bryce, 2026.
-- Hands-on Terraform and AWS infrastructure projects.
-- Kubernetes, Helm and GitOps.
-- Jenkins and GitHub Actions CI/CD pipelines.
-- Deployment Automation and Release Engineering.
-- Monitoring, Logging and Troubleshooting.
-
-### Software Quality Assurance
-
-- Approximately five years of professional QA experience.
-- Functional, Regression and Integration Testing.
-- End-to-End (E2E) and Smoke Testing.
-- Acceptance Testing and User Acceptance Testing (UAT).
-- Release Validation and Defect Management.
-- Test Planning, Execution and Documentation (STP, STD, STR).
-- Jira and HP Quality Center.
-- Agile and Scrum methodologies.
-
-### Enterprise Systems & Integration
-
-- Oracle ERP Cloud Implementation.
-- Enterprise Systems and Business Process Analysis.
-- SQL, OTBI and Smart View.
-- REST API and System Integration.
-- Technical Troubleshooting.
-- Enterprise Customer Support.
-
-### AI Agents & Automation
-
-- Independent AI Agent implementation projects.
-- Multi-Agent Architecture and MCP integrations.
-- Workflow Automation.
-- Prompt Engineering.
-- Structured and Scheduled Reporting Design.
-- Human Approval and Governance.
+| Area | Experience |
+|---|---|
+| **DevOps Engineering** | John Bryce professional training, 2026. Hands-on infrastructure, CI/CD, Kubernetes and GitOps projects. |
+| **Software Quality Assurance** | Approximately five years of professional QA experience, including functional, regression, integration, acceptance testing, test documentation and defect management. |
+| **Enterprise Systems** | Oracle ERP Cloud implementation, business process analysis, SQL, system integration and technical troubleshooting. |
+| **AI & Automation** | Independent AI agent projects, MCP integrations, governance and workflow automation. |
 
 ---
 
-## 🎯 Career Opportunities
+## 🎯 Career Focus
 
-Seeking my first professional opportunity in DevOps, infrastructure, deployment or automation engineering, leveraging my professional background in enterprise systems and software quality assurance.
+Seeking my first professional DevOps opportunity, bringing established experience in software quality and enterprise systems.
 
-### Primary Focus
+**Primary roles:** Junior DevOps Engineer · Cloud Operations · Deployment Engineer · Build & Release · Infrastructure Automation
 
-- Junior DevOps Engineer
-- Cloud Operations Engineer
-- Deployment Engineer
-- Build & Release Engineer
-- Infrastructure Automation Engineer
+**Related opportunities:** QA Infrastructure, Systems Integration and Technical Operations.
 
-### Additional Areas of Interest
-
-- Platform Engineering
-- DevSecOps
-- Technical Operations
-- Systems Integration
-- QA Infrastructure & Automation
-- AI Agent Integration & Automation
-- Monitoring & Observability
-
-📍 Israel
-
----
-
-<h3 align="center">Engineering Mindset</h3>
-
-<p align="center">
-  <b>Build • Automate • Test • Validate • Deploy • Improve</b>
-</p>
-
-<p align="center">
-  <i>Continuous learning. Reliable systems. Quality-driven engineering.</i>
-</p>
+📍 Based in Israel.
 
 <p align="center">
   <a href="https://github.com/hatif007?tab=repositories">
@@ -622,6 +431,8 @@ Seeking my first professional opportunity in DevOps, infrastructure, deployment 
   </a>
 </p>
 
+---
+
 <p align="center">
-  Thank you for visiting my profile!
+  <b>Build · Automate · Test · Validate · Deploy</b>
 </p>
