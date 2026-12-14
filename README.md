@@ -181,20 +181,21 @@ A separate practical project focused on Helm-based deployment, Argo CD reconcili
 <br>
 
 | Domain | Practical Skills |
-|---|---|
-| Infrastructure | AWS EC2, VPC, Security Groups, SSH |
-| Containers | K3s, Minikube, Docker Compose, Docker Hub, GHCR |
-| CI/CD | Pipeline Automation, Quality Gates, Release Promotion |
-| Deployment | Helm, ApplicationSet, Rollout, Rollback, Health Checks |
-| Security | Bandit, Trivy, Credential Management |
-| Validation | Pytest, Flake8, Kubeconform, Manifest Validation |
-| Professional QA | Functional, Regression, Integration, E2E and Smoke Testing |
-| Acceptance Testing | UAT, Acceptance Testing, Release Validation |
-| Test Management | Jira, HP Quality Center, STP, STD, STR, Defect Management |
-| Observability | Metrics, Log Analysis, Health Monitoring |
-| AI Automation | MCP, Multi-Agent Workflows, Prompt Engineering, Approval Gates |
-| Enterprise Integration | Oracle ERP Cloud, REST API, JSON, SQL, OTBI, Smart View |
-| Technical Operations | Linux, Networking, Troubleshooting, PowerShell, Bash |
+| :--- | :--- |
+| **Infrastructure** | AWS EC2, VPC, Security Groups, SSH |
+| **Containers** | K3s, Minikube, Docker Compose, Docker Hub, GHCR |
+| **CI/CD** | Pipeline Automation, Quality Gates, Release Promotion |
+| **Deployment** | Helm, ApplicationSet, Rollout, Rollback, Health Checks |
+| **Security** | Bandit, Trivy, Credential Management |
+| **Validation** | Pytest, Flake8, Kubeconform, Manifest Validation |
+| **Professional QA** | Functional, Regression, Integration, E2E, and Smoke Testing |
+| **Acceptance Testing** | UAT, Acceptance Testing, Release Validation |
+| **Test Management** | Jira, HP Quality Center, STP, STD, STR, Defect Management |
+| **Observability** | Metrics, Log Analysis, Health Monitoring |
+| **AI Automation** | MCP, Multi-Agent Workflows, Prompt Engineering, Approval Gates |
+| **Enterprise Integration** | Oracle ERP Cloud, REST API, JSON, SQL, OTBI, Smart View |
+| **Technical Operations** | Linux, Networking, Troubleshooting, PowerShell, Bash |
+
 ### Software QA & Test Automation
 
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
