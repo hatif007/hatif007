@@ -134,6 +134,21 @@ Currently seeking my first professional opportunity in DevOps, Cloud Operations,
 
 
 ---
+## 🎯 Core Competencies
+
+| Domain | Practical Skills |
+|---|---|
+| ☁️ Cloud & Infrastructure | Infrastructure as Code, AWS Provisioning, Linux |
+| 🔄 CI/CD & GitOps | Pipeline Automation, Environment Promotion, Declarative Deployments |
+| 🚀 Deployment Engineering | Kubernetes, Helm, Rollout & Rollback |
+| 🛡️ Quality & Security | E2E Testing, Smoke Testing, Security Scanning |
+| 🤖 AI & Automation | AI Agents, MCP Integration, Workflow Automation |
+| 🔗 Systems Integration | Enterprise Systems, APIs, Technical Troubleshooting |
+| 📊 Monitoring & Operations | Health Checks, Metrics, Logging & Observability |
+| ✅ Release Validation | Quality Gates, Defect Management, Regression Testing |
+
+---
+
 
 ## 🚀 Featured Projects
 
