@@ -158,14 +158,17 @@ Open to Junior DevOps, Cloud Operations, Deployment, Build & Release, Infrastruc
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [GitHub Actions Capstone](https://github.com/hatif007/devops-final-exam-actions) | Automated CI/CD, security scanning and release promotion | GitHub Actions, Docker, Python, Trivy |
-| [GitOps Capstone](https://github.com/hatif007/devops-final-exam-gitops) | Multi-environment declarative deployment | Kubernetes, Helm, Argo CD |
-| [Jenkins Capstone](https://github.com/hatif007/devops-final-exam) | Jenkins CI with dynamic Kubernetes build agents and automated DEV configuration updates | Jenkins, Docker, Kubernetes |
-| [GitOps Training](https://github.com/hatif007/devops-training-gitops) | Declarative deployments, health checks and Git-based rollback practice | Helm, Argo CD, GHCR |
-| [Terraform Project](https://github.com/hatif007/Terraform-Task) | AWS EC2 provisioning and infrastructure automation | AWS, Terraform, Docker |
-| [AI Agent Registry](https://github.com/hatif007/shalom-lamalka-agent-registry) | Personal business automation and multi-agent governance project | AI Agents, APIs, GitHub Actions |
+| Project | Key Capabilities |
+|---|---|
+| [🔄 GitHub Actions Capstone](https://github.com/hatif007/devops-final-exam-actions) | CI/CD Automation, E2E Testing, Pytest, Security Scanning, Quality Gates, Release Promotion |
+| [☸️ GitOps Capstone](https://github.com/hatif007/devops-final-exam-gitops) | Multi-Environment Deployments (DEV/QA/PRD), Kubernetes, Helm, ApplicationSet, Argo CD |
+| [⚙️ Jenkins Capstone](https://github.com/hatif007/devops-final-exam) | Dynamic Kubernetes Build Agents, Automated Testing, Docker Builds, Security Scanning, GitOps Updates |
+| [🚀 GitOps Training](https://github.com/hatif007/devops-training-gitops) | Declarative Deployments, Health Checks, Smoke Testing, Self-Healing, Git-Based Rollback |
+| [☁️ Terraform Project](https://github.com/hatif007/Terraform-Task) | Infrastructure as Code, AWS EC2, S3 Remote State, Security Groups, Automated Provisioning |
+| [🤖 AI Agent Registry](https://github.com/hatif007/shalom-lamalka-agent-registry) | Independent Multi-Agent Project, MCP Integrations, API Integration, Workflow Automation, Governance & Acceptance Testing |
+
+---
+
 
 ---
 
