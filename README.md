@@ -1,16 +1,25 @@
 
+ 
 <h1 align="center">Hi, I'm Yoav Barel 👋</h1>
 
-<h3 align="center">Junior DevOps Engineer Candidate</h3>
+<h3 align="center">
+  Junior DevOps Engineer | Cloud & Automation
+</h3>
 
 <p align="center">
-  Cloud Infrastructure | CI/CD | Kubernetes | Automation | GitOps
+  CI/CD • Kubernetes • GitOps • Deployment • AI Agents
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to_Work-Junior_DevOps-success?style=for-the-badge" />
+  Enterprise Systems & Software QA Background
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to_Work-Available-success?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Location-Israel-blue?style=for-the-badge" />
 </p>
+
+---
 
 ---
 
