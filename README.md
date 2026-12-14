@@ -1,6 +1,4 @@
-
- 
-<h1 align="center">Hi I'm Yoav Barel 👋</h1>
+<h1 align="center">Hi, I'm Yoav Barel 👋</h1>
 
 <h3 align="center">
   Junior DevOps Engineer | Cloud & Automation
@@ -21,8 +19,6 @@
 
 ---
 
----
-
 ## 👨‍💻 About Me
 
 Aspiring DevOps Engineer with over seven years of professional experience in enterprise systems, Oracle ERP Cloud implementation, and Software Quality Assurance.
@@ -37,14 +33,6 @@ Aspiring DevOps Engineer with over seven years of professional experience in ent
 Passionate about infrastructure automation, reliable deployments, software quality and intelligent workflows.
 
 Open to Junior DevOps, Cloud Operations, Deployment, Build & Release, Infrastructure Automation and Integration Engineering opportunities.
-
----
-
-
----
-
----
-
 
 ---
 
@@ -131,14 +119,11 @@ Open to Junior DevOps, Cloud Operations, Deployment, Build & Release, Infrastruc
 ![Networking](https://img.shields.io/badge/Networking-365DA8?style=for-the-badge)
 
 ---
-
-
----
 ## 🎯 Core Competencies
 
 | Domain | Practical Skills |
 |---|---|
-| ☁️ Cloud Infrastructure & IaC | AWS, Terraform, EC2, S3, VPC, Remote State |
+| ☁️ Cloud Infrastructure & IaC | AWS, Terraform, EC2, existing VPC, Security Groups |
 | 🐧 Systems & Networking | Linux, SSH, HTTP/HTTPS, Ingress, Load Balancing |
 | 🔄 CI/CD & GitOps | Pipeline Automation, Environment Promotion, Declarative Deployments |
 | 🚀 Deployment Engineering | Kubernetes, Helm, Rollout & Rollback |
@@ -153,9 +138,6 @@ Open to Junior DevOps, Cloud Operations, Deployment, Build & Release, Infrastruc
 
 ---
 
----
-
-
 ## 🚀 Featured Projects
 
 | Project | Key Capabilities |
@@ -164,11 +146,8 @@ Open to Junior DevOps, Cloud Operations, Deployment, Build & Release, Infrastruc
 | [☸️ GitOps Capstone](https://github.com/hatif007/devops-final-exam-gitops) | Multi-Environment Deployments (DEV/QA/PRD), Kubernetes, Helm, ApplicationSet, Argo CD |
 | [⚙️ Jenkins Capstone](https://github.com/hatif007/devops-final-exam) | Dynamic Kubernetes Build Agents, Automated Testing, Docker Builds, Security Scanning, GitOps Updates |
 | [🚀 GitOps Training](https://github.com/hatif007/devops-training-gitops) | Declarative Deployments, Health Checks, Smoke Testing, Self-Healing, Git-Based Rollback |
-| [☁️ Terraform Project](https://github.com/hatif007/Terraform-Task) | Infrastructure as Code, AWS EC2, S3 Remote State, Security Groups, Automated Provisioning |
+| [☁️ Terraform Project](https://github.com/hatif007/Terraform-Task) | Infrastructure as Code, AWS EC2, existing VPC, Security Groups, Automated Provisioning |
 | [🤖 AI Agent Registry](https://github.com/hatif007/shalom-lamalka-agent-registry) | Independent Multi-Agent Project, MCP Integrations, API Integration, Workflow Automation, Governance & Acceptance Testing |
-
----
-
 
 ---
 
@@ -199,12 +178,11 @@ flowchart TD
 
     E --> J{"Push to DEV?"}
     J -->|No| K["PR Validation Only"]
-    J -->|Yes| L["Docker Hub"]
-    I --> L
-
-    L --> M["GitOps Repository"]
-
-    E -->|Successful DEV delivery| N["Release Promotion"]
+    J -->|Yes| DEVUPDATE["Publish to Docker Hub and update DEV tag"]
+    I --> JDEV["Publish to Docker Hub and update DEV tag only"]
+    DEVUPDATE --> M["GitOps Repository"]
+    JDEV --> M
+    DEVUPDATE --> N["Release Promotion"]
     N --> O["Update QA Image Tag"]
     O --> P["Helm Lint / Template / Kubeconform"]
     P --> Q{"QA Passed and Tag Matches?"}
@@ -236,10 +214,25 @@ flowchart TD
     class B,C,D,E ci
     class F,G,H,I jenkins
     class P,Q,S,AA,AB quality
-    class L registry
+    class DEVUPDATE,JDEV registry
     class M,V,W gitops
     class X,Y,Z env
 ```
+### Engineering Highlights
+
+- Two alternative CI implementations: GitHub Actions and Jenkins.
+- Automated application testing, code analysis and vulnerability scanning.
+- Dynamic Kubernetes build agents in Jenkins.
+- Versioned Docker images and declarative GitOps configuration.
+- Automated QA and PRD promotion using GitHub Actions.
+- Helm validation, release integrity checks and structured reporting.
+- Argo CD automated reconciliation, self-healing and pruning.
+- PRD PostSync smoke testing and a separate manual E2E workflow.
+
+> This architecture represents a hands-on laboratory capstone. Jenkins automates DEV delivery, while GitHub Actions implements QA and PRD promotion. Manifest validation does not establish live QA health, and security scanning is not configured to block all vulnerability findings.
+
+---
+
 ## ☁️ Terraform & AWS Infrastructure Architecture
 
 ```mermaid
@@ -297,21 +290,6 @@ flowchart TD
     class M,N,O argo
     class Q,R,S,T validation
 
-### Engineering Highlights
-
-- Two alternative CI implementations: GitHub Actions and Jenkins.
-- Automated application testing, code analysis and vulnerability scanning.
-- Dynamic Kubernetes build agents in Jenkins.
-- Versioned Docker images and declarative GitOps configuration.
-- Automated QA and PRD promotion using GitHub Actions.
-- Helm validation, release integrity checks and structured reporting.
-- Argo CD automated reconciliation, self-healing and pruning.
-- PRD PostSync smoke testing and a separate manual E2E workflow.
-
-> This architecture represents a hands-on laboratory capstone. Jenkins automates DEV delivery, while GitHub Actions implements QA and PRD promotion. Manifest validation does not establish live QA health, and security scanning is not configured to block all vulnerability findings.
-
----
-
 ```
 
 ### Engineering Highlights
@@ -340,7 +318,6 @@ flowchart TD
 
 ---
 
-
 ## 🎓 Professional Background
 
 - DevOps Professional Training — John Bryce, 2026
@@ -354,7 +331,7 @@ flowchart TD
 
 ## 🎯 Career Goals
 
-Seeking Junior DevOps Engineer opportunities in Israel.
+Seeking Junior DevOps and related infrastructure and automation opportunities in Israel.
 
 Areas of interest:
 
@@ -366,6 +343,8 @@ Areas of interest:
 - DevSecOps
 - Platform Engineering
 - Monitoring and Observability
+- Deployment Engineering and Build & Release
+- Cloud Operations and Systems Integration
 
 ---
 
