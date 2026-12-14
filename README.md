@@ -320,12 +320,35 @@ flowchart TD
 
 ## 🎓 Professional Background
 
+### DevOps & Cloud Engineering
 - DevOps Professional Training — John Bryce, 2026
+- Hands-on Cloud Infrastructure & Terraform Projects
+- CI/CD, Kubernetes, Helm & GitOps
+- Infrastructure Automation & Deployment Engineering
+
+### Enterprise Systems & Integration
 - Oracle ERP Cloud Implementation
-- Software Quality Assurance
-- Enterprise Systems
-- Technical Troubleshooting
-- SQL and Business Process Analysis
+- Business Process Analysis
+- System Integration & Technical Troubleshooting
+- SQL, OTBI & Smart View
+- Enterprise Customer Support
+
+### Software Quality Assurance
+- Approximately 5 Years of Professional QA Experience
+- Functional, Regression & Integration Testing
+- End-to-End (E2E) & Smoke Testing
+- Acceptance Testing & UAT
+- Release Validation & Defect Management
+- Jira, HP Quality Center & Agile/Scrum
+
+### AI Agents & Automation
+- Independent AI Agent Implementation Projects
+- Multi-Agent Workflows & MCP Integrations
+- API Integration & Workflow Automation
+- Scheduled Reporting & Human Approval Gates
+
+---
+
 
 ---
 
