@@ -138,14 +138,20 @@ Currently seeking my first professional opportunity in DevOps, Cloud Operations,
 
 | Domain | Practical Skills |
 |---|---|
-| ☁️ Cloud & Infrastructure | Infrastructure as Code, AWS Provisioning, Linux |
+| ☁️ Cloud Infrastructure & IaC | AWS, Terraform, EC2, S3, VPC, Remote State |
+| 🐧 Systems & Networking | Linux, SSH, HTTP/HTTPS, Ingress, Load Balancing |
 | 🔄 CI/CD & GitOps | Pipeline Automation, Environment Promotion, Declarative Deployments |
 | 🚀 Deployment Engineering | Kubernetes, Helm, Rollout & Rollback |
-| 🛡️ Quality & Security | E2E Testing, Smoke Testing, Security Scanning |
-| 🤖 AI & Automation | AI Agents, MCP Integration, Workflow Automation |
-| 🔗 Systems Integration | Enterprise Systems, APIs, Technical Troubleshooting |
-| 📊 Monitoring & Operations | Health Checks, Metrics, Logging & Observability |
-| ✅ Release Validation | Quality Gates, Defect Management, Regression Testing |
+| 🧪 Software Quality Assurance | Functional Testing, Regression Testing, Integration Testing, End-to-End Testing, Smoke Testing |
+| ✅ Acceptance & Release Testing | User Acceptance Testing (UAT), Acceptance Testing, Release Readiness, Quality Gates |
+| 📋 Test Management | Jira, HP Quality Center, STP, STD, STR, Defect Management |
+| 🛡️ DevSecOps | Trivy, Bandit, Flake8, Pytest, Kubeconform |
+| 🤖 AI Agents & Automation | MCP, Multi-Agent Workflows, Prompt Engineering, Human Approval Gates |
+| 🔗 Enterprise Systems & Integration | Oracle ERP Cloud, REST APIs, SQL, JSON |
+| 📊 Monitoring & Observability | Prometheus, Grafana, Loki, Health Checks |
+| ⚙️ Technical Operations | Troubleshooting, Log Analysis, Bash, Python, PowerShell |
+
+---
 
 ---
 
