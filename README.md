@@ -25,51 +25,21 @@
 
 ## 👨‍💻 About Me
 
-I am transitioning into DevOps Engineering, bringing over seven years of professional experience in enterprise systems, Oracle ERP Cloud implementation, and Software Quality Assurance (QA).
+Aspiring DevOps Engineer with over seven years of professional experience in enterprise systems, Oracle ERP Cloud implementation, and Software Quality Assurance.
 
-Currently completing professional DevOps training at John Bryce in December 2026.
+🎓 Completing professional DevOps training at John Bryce in December 2026.
 
-### 🚀 DevOps & Infrastructure – Hands-on Projects
+- 🚀 **DevOps & Cloud:** AWS, Terraform, Kubernetes, Docker, Helm, CI/CD and GitOps.
+- 🧪 **Software QA:** E2E, Smoke, Regression, Integration and Acceptance Testing, Jira and Release Validation.
+- 🤖 **AI & Automation:** Independent AI Agent projects, MCP integrations and multi-agent workflows.
+- 🔗 **Enterprise Systems:** System integration, Oracle ERP Cloud, SQL and technical troubleshooting.
 
-- ☁️ AWS Cloud Infrastructure & Terraform (IaC)
-- 🐳 Docker, Kubernetes & Helm
-- 🔄 CI/CD Pipeline Development & GitOps
-- 🚀 Deployment Automation & Release Management
-- ⚙️ Infrastructure Provisioning & Automation
-- 🔒 DevSecOps, Security Scanning & Automated Quality Gates
-- 📊 Monitoring, Logging & Observability
-- 🐧 Linux, Bash, Python & Technical Troubleshooting
+Passionate about infrastructure automation, reliable deployments, software quality and intelligent workflows.
 
-### 🧪 Software Quality Assurance – Professional Background
+Open to Junior DevOps, Cloud Operations, Deployment, Build & Release, Infrastructure Automation and Integration Engineering opportunities.
 
-- Functional & Regression Testing
-- End-to-End (E2E) Testing
-- Integration & Smoke Testing
-- Acceptance Testing & User Acceptance Testing (UAT)
-- Release Validation & Readiness
-- Test Planning, Execution & Documentation (STP, STD, STR)
-- Defect Management with Jira & HP Quality Center
-- Agile & Scrum Methodologies
+---
 
-### 🤖 AI Agents & Intelligent Automation – Independent Projects
-
-- AI Agent Implementation & Configuration
-- Multi-Agent Workflows & Orchestration
-- Model Context Protocol (MCP) Integrations
-- Prompt Engineering & Workflow Automation
-- API Integration & Scheduled Reporting
-- Human-in-the-Loop & Approval Gates
-
-### 🔗 Enterprise Systems & Integration
-
-- Oracle ERP Cloud Implementation
-- System Integration & Business Process Analysis
-- SQL & Technical Troubleshooting
-- Enterprise Customer Support
-
-I combine my professional background with practical DevOps training and independent AI automation projects.
-
-Currently seeking my first professional opportunity in DevOps, Cloud Operations, Deployment Engineering, Infrastructure Automation, Build & Release Engineering, or related technical roles.
 
 ---
 
