@@ -172,32 +172,90 @@ Open to Junior DevOps, Cloud Operations, Deployment, Build & Release, Infrastruc
 
 ---
 
-## 🏗️ DevOps Capstone Architecture
+## 🏗️ DevOps CI/CD & GitOps Architecture
 
 ```mermaid
 flowchart TD
-    A["Application Source Code"] --> B["GitHub Actions CI"]
-    A --> C["Jenkins CI"]
-    B --> D["Testing and Security Scanning"]
-    C --> E["Kubernetes Build Agents"]
-    E --> F["Testing and Security Scanning"]
-    D --> G["Docker Hub"]
-    F --> G
-    B --> H["GitOps Repository"]
-    C --> H
-    H --> I["Helm and ApplicationSets"]
-    I --> J["Argo CD"]
-    J --> K["DEV"]
-    J --> L["QA"]
-    J --> M["PRD"]
-    G -.-> J
+    A["Flask Application - GitHub"]
+
+    subgraph GHA["GitHub Actions Implementation"]
+        B["PR or Push to DEV"]
+        C["Pytest / Flake8 / Bandit"]
+        D["Docker Build and Artifact"]
+        E["Trivy Security Scan"]
+        B --> C --> D --> E
+    end
+
+    subgraph JEN["Jenkins Implementation"]
+        F["Jenkins Pipeline"]
+        G["Dynamic Kubernetes Build Agents"]
+        H["Pytest / Flake8 / Bandit"]
+        I["Docker Build and Trivy Scan"]
+        F --> G --> H --> I
+    end
+
+    A --> B
+    A --> F
+
+    E --> J{"Push to DEV?"}
+    J -->|No| K["PR Validation Only"]
+    J -->|Yes| L["Docker Hub"]
+    I --> L
+
+    L --> M["GitOps Repository"]
+
+    E -->|Successful DEV delivery| N["Release Promotion"]
+    N --> O["Update QA Image Tag"]
+    O --> P["Helm Lint / Template / Kubeconform"]
+    P --> Q{"QA Passed and Tag Matches?"}
+    Q -->|No| R["Stop PRD Promotion"]
+    Q -->|Yes| S["Recheck QA Tag"]
+    S --> T["Update PRD Image Tag"]
+
+    O --> M
+    T --> M
+    P -.-> U["JSON Reports and Slack"]
+
+    M --> V["Helm and ApplicationSet"]
+    V --> W["Argo CD - Auto Sync / Self-Heal / Prune"]
+
+    W --> X["DEV Environment"]
+    W --> Y["QA Environment"]
+    W --> Z["PRD Environment"]
+
+    Z --> AA["PostSync HTTP Smoke Test"]
+    Z -.-> AB["Manual PRD E2E Workflow"]
+
+    classDef ci fill:#2088FF,color:#fff,stroke:#1565C0
+    classDef jenkins fill:#D24939,color:#fff,stroke:#A52A2A
+    classDef quality fill:#2E7D32,color:#fff,stroke:#1B5E20
+    classDef registry fill:#2496ED,color:#fff
+    classDef gitops fill:#EF7B4D,color:#fff
+    classDef env fill:#326CE5,color:#fff
+
+    class B,C,D,E ci
+    class F,G,H,I jenkins
+    class P,Q,S,AA,AB quality
+    class L registry
+    class M,V,W gitops
+    class X,Y,Z env
 ```
 
-The capstone demonstrates two alternative CI implementations sharing a declarative GitOps repository.
+### Engineering Highlights
 
-GitHub Actions includes automated environment promotion, while the Jenkins implementation automates CI, image publishing and DEV configuration updates.
+- Two alternative CI implementations: GitHub Actions and Jenkins.
+- Automated application testing, code analysis and vulnerability scanning.
+- Dynamic Kubernetes build agents in Jenkins.
+- Versioned Docker images and declarative GitOps configuration.
+- Automated QA and PRD promotion using GitHub Actions.
+- Helm validation, release integrity checks and structured reporting.
+- Argo CD automated reconciliation, self-healing and pruning.
+- PRD PostSync smoke testing and a separate manual E2E workflow.
+
+> This architecture represents a hands-on laboratory capstone. Jenkins automates DEV delivery, while GitHub Actions implements QA and PRD promotion. Manifest validation does not establish live QA health, and security scanning is not configured to block all vulnerability findings.
 
 ---
+
 
 ## 🎓 Professional Background
 
