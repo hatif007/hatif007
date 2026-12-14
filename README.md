@@ -19,11 +19,11 @@
 
 ## 👨‍💻 About Me
 
-Junior DevOps candidate with over seven years of professional experience in enterprise systems, Oracle ERP Cloud implementation and Software Quality Assurance, including approximately five years in QA.
+I bring approximately five years of professional Software QA experience into DevOps, with a focus on automated quality gates, release integrity and reliable software delivery.
 
-Completing professional DevOps training at **John Bryce — December 2026**.
+My broader professional background includes over seven years of experience in enterprise systems, Oracle ERP Cloud implementation, software quality and technical troubleshooting.
 
-My focus is infrastructure automation, reliable CI/CD pipelines, declarative deployments and software quality throughout the delivery lifecycle.
+Currently completing professional DevOps training at **John Bryce — December 2026**, with hands-on projects in cloud infrastructure, Terraform, Kubernetes, CI/CD and GitOps.
 
 ---
 
@@ -33,44 +33,76 @@ My focus is infrastructure automation, reliable CI/CD pipelines, declarative dep
 
 **GitHub Actions · Jenkins · Docker · Kubernetes · Helm · Argo CD**
 
-Designed and implemented two alternative CI pipelines and a multi-environment GitOps delivery architecture for DEV, QA and PRD.
+Designed and implemented two alternative CI pipelines and a declarative GitOps delivery architecture across DEV, QA and PRD training environments.
 
-**Engineering capabilities:**
-
-- Parallel application testing, linting and static security analysis.
+- Parallel application testing, linting and security analysis.
 - Versioned Docker images and artifact management.
-- Trivy security scanning with blocking critical vulnerability criteria in GitHub Actions.
+- Trivy scanning with blocking criteria for matching critical vulnerabilities.
 - Automated environment promotion with QA image-tag verification.
 - Dynamic Kubernetes build agents in Jenkins.
 - PRD PostSync smoke testing and manually triggered E2E validation.
 
+| Repository | Implementation |
+|---|---|
+| [GitHub Actions](https://github.com/hatif007/devops-final-exam-actions) | CI/CD, automated testing and release promotion |
+| [Jenkins](https://github.com/hatif007/devops-final-exam/tree/dev) | Dynamic Kubernetes agents and DEV delivery |
+| [GitOps](https://github.com/hatif007/devops-final-exam-gitops) | Helm, ApplicationSet and Argo CD |
+
+**Explore the implementation:**
+
+[CI Pipeline](https://github.com/hatif007/devops-final-exam-actions/blob/dev/.github/workflows/flask-ci.yaml) · [Promotion Workflow](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/cd-promotion.yaml) · [QA Validation](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/qa-tests.yaml) · [Jenkinsfile](https://github.com/hatif007/devops-final-exam/blob/dev/Jenkinsfile)
+
+**Verified Workflow Execution — December 13, 2026**
+
+![Workflow](https://img.shields.io/badge/Promotion_Workflow-Passed-2E7D32?style=flat-square)
+![Jobs](https://img.shields.io/badge/Jobs-5%2F5_Passed-2E7D32?style=flat-square)
+
+All five promotion jobs completed successfully, including QA promotion, Helm validation, PRD promotion and Slack reporting.
+
+[**View verified workflow run →**](https://github.com/hatif007/devops-final-exam-actions/actions/runs/49108894343)
+
+<details>
+<summary><b>View CI/CD & GitOps Architecture</b></summary>
+
+<br>
+
 ```mermaid
 flowchart TD
-    A["Application Code"] --> B["GitHub Actions"]
-    A --> C["Jenkins Kubernetes Agents"]
+    A["Application Code"]
 
-    B --> D["Tests / Build / Security Scan"]
-    C --> E["Tests / Build / Security Scan"]
+    A --> B["GitHub Actions CI"]
+    A --> C["Jenkins CI - Kubernetes Agents"]
 
-    D --> F["Publish Image / Update DEV"]
-    E --> G["Publish Image / Update DEV Only"]
+    B --> D["Tests / Docker Build / Security Scan"]
+    C --> E["Tests / Docker Build / Security Scan"]
 
-    F --> H["QA Manifest Validation"]
-    H --> I{"QA and Tag Checks Passed?"}
+    D --> F{"Push to DEV?"}
+    F -->|No| G["PR Validation Only"]
+    F -->|Yes| H["Publish Image and Update DEV"]
 
-    I -->|Yes| J["Update PRD Tag"]
-    I -->|No| K["Stop Promotion"]
+    E --> I["Publish Image and Update DEV Only"]
 
-    F --> L["GitOps Repository"]
-    G --> L
-    H --> L
-    J --> L
+    H --> J["Update QA Image Tag"]
+    J --> K["Helm Lint / Template / Kubeconform"]
 
-    L --> M["Helm / ApplicationSet / Argo CD"]
+    K --> L{"Validation and Tag Checks Passed?"}
 
-    M --> N["DEV"]
-    M --> O["QA"]
-    M --> P["PRD"]
+    L -->|Yes| M["Recheck QA Tag and Update PRD"]
+    L -->|No| N["Stop PRD Promotion"]
+
+    H --> O["GitOps Repository"]
+    I --> O
+    J --> O
+    M --> O
+
+    O --> P["Helm / ApplicationSet / Argo CD"]
+
+    P --> Q["DEV"]
+    P --> R["QA"]
+    P --> S["PRD"]
+
+    S --> T["PostSync Smoke Test"]
+    U["Manual E2E Workflow"] -.-> S
 
     classDef ci fill:#2088FF,color:#fff
     classDef jenkins fill:#D24939,color:#fff
@@ -78,24 +110,16 @@ flowchart TD
     classDef gitops fill:#C75B32,color:#fff
     classDef env fill:#326CE5,color:#fff
 
-    class B,D,F ci
-    class C,E,G jenkins
-    class H,I,J,K quality
-    class L,M gitops
-    class N,O,P env
+    class B,D,F,H ci
+    class C,E,I jenkins
+    class K,L,N,T,U quality
+    class J,M,O,P gitops
+    class Q,R,S env
 ```
 
-| Repository | Implementation |
-|---|---|
-| [GitHub Actions](https://github.com/hatif007/devops-final-exam-actions) | CI/CD, automated testing and release promotion |
-| [Jenkins](https://github.com/hatif007/devops-final-exam) | Kubernetes build agents and DEV delivery |
-| [GitOps](https://github.com/hatif007/devops-final-exam-gitops) | Helm, ApplicationSet and Argo CD |
+</details>
 
-**Explore the code:**
-
-[CI Pipeline](https://github.com/hatif007/devops-final-exam-actions/blob/dev/.github/workflows/flask-ci.yaml) · [Promotion Workflow](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/cd-promotion.yaml) · [QA Validation](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/qa-tests.yaml) · [Jenkinsfile](https://github.com/hatif007/devops-final-exam/blob/dev/Jenkinsfile)
-
-> Training environment. QA promotion validates manifests and image tags; live QA health validation remains an improvement area. Jenkins uses non-blocking handling for selected quality and security checks.
+> Training architecture: GitHub Actions implements QA and PRD promotion, while Jenkins updates DEV configuration. QA validation checks manifests and image tags, not live application health. Jenkins uses non-blocking handling for selected quality and security checks.
 
 ---
 
@@ -110,9 +134,9 @@ Automated AWS EC2 provisioning and environment configuration using Infrastructur
 - Automated Docker and Docker Compose installation using Terraform `remote-exec`.
 - K3s Kubernetes and Argo CD installation.
 
-**Documented validation:** Successful Terraform provisioning, SSH connectivity, Docker runtime verification and running Argo CD pods.
+**Documented validation:** Successful Terraform provisioning, SSH connectivity, Docker runtime verification and running Argo CD pods in a historical laboratory environment.
 
-[**Explore Terraform Project →**](https://github.com/hatif007/Terraform-Task)
+[**Explore Terraform implementation →**](https://github.com/hatif007/Terraform-Task)
 
 ---
 
@@ -120,13 +144,15 @@ Automated AWS EC2 provisioning and environment configuration using Infrastructur
 
 **Kubernetes · Helm · Argo CD · Git · GHCR**
 
-Declarative application deployment with automated reconciliation, self-healing, health checks and version-controlled recovery.
+Declarative application deployment, automated reconciliation, self-healing, health checks and version-controlled recovery.
 
 **Engineering case:** Used Git Revert to restore the desired application image tag from `jenkins-17` to `jenkins-25`.
 
-This demonstrates configuration-level rollback and traceable recovery through Git. Successful live reconciliation requires separate verification.
+The configuration change is verified through a merged Pull Request, demonstrating traceable recovery through Git.
 
-[**Explore GitOps Project →**](https://github.com/hatif007/devops-training-gitops)
+[**View merged rollback PR #6 →**](https://github.com/hatif007/devops-training-gitops/pull/6) · [Project Repository](https://github.com/hatif007/devops-training-gitops)
+
+*Configuration rollback verified. Successful live reconciliation requires separate evidence.*
 
 ---
 
@@ -134,15 +160,25 @@ This demonstrates configuration-level rollback and traceable recovery through Gi
 
 **AI Agents · MCP · REST APIs · GitHub Actions**
 
-Independent business automation project integrating specialized AI agents, analytics, structured reporting and human approval boundaries.
+Independent business automation project combining specialized AI agents, analytics, structured reporting and human approval boundaries.
 
-- Multi-agent architecture for Data, SEO and Website analysis.
+- Multi-agent architecture for Data, SEO, Website and Growth Manager roles.
 - Version-controlled agent registry and governance.
-- Read-only access policies and synthetic validation.
+- MCP integrations, read-only access policies and synthetic validation.
 
 **Validation:** Registry CI and synthetic guard tests passed. Live integrations are partially validated; full autonomous orchestration remains subject to validation.
 
 [**Explore AI Agent Registry →**](https://github.com/hatif007/shalom-lamalka-agent-registry)
+
+---
+
+## 🔍 Engineering Highlights
+
+| Engineering Challenge | Implementation & Evidence |
+|---|---|
+| **Release Integrity** | Validate the QA candidate and recheck the tested image tag before PRD promotion. [View code](https://github.com/hatif007/devops-final-exam-actions/blob/main/.github/workflows/cd-promotion.yaml) |
+| **GitOps Recovery** | Restore a previous desired application configuration through Git Revert. [View merged PR](https://github.com/hatif007/devops-training-gitops/pull/6) |
+| **Infrastructure Automation** | Provision AWS infrastructure and automate environment bootstrap. [View Terraform project](https://github.com/hatif007/Terraform-Task) |
 
 ---
 
@@ -172,27 +208,46 @@ Independent business automation project integrating specialized AI agents, analy
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-### Additional Engineering Skills
+<details>
+<summary><b>Additional hands-on engineering skills</b></summary>
+
+<br>
 
 | Domain | Skills |
 |---|---|
-| Automated Testing | Pytest, Smoke Testing, CI/CD Test Integration |
-| DevSecOps | Bandit, Trivy, Credential Management |
-| Release Validation | Flake8, Helm Lint, Kubeconform, Version Verification |
-| Observability | Prometheus, Grafana, Loki, Log Analysis |
+| Test Automation | Pytest, CI/CD Test Integration, Automated Smoke Tests |
+| DevSecOps | Bandit, Security Scanning, Credential Management |
+| Release Validation | Flake8, Helm Lint, Kubeconform, Image Tag Verification |
+| Observability | Prometheus, Loki, Metrics, Log Analysis, Health Checks |
+| Containers | K3s, Minikube, Docker Compose, Docker Hub, GHCR |
 | Systems & Networking | SSH, HTTP/HTTPS, Ingress, Load Balancing |
-| Automation & Integration | PowerShell, SQL, YAML, REST APIs, JSON, MCP |
+| Automation | PowerShell, SQL, YAML, REST APIs, JSON, MCP |
+| AI Integration | AI Agents, Multi-Agent Workflows, Prompt Engineering, Approval Gates |
+
+</details>
 
 ---
 
 ## 🎓 Professional Background
 
-| Area | Experience |
-|---|---|
-| **Software QA** | Approximately five years of professional experience in Functional, Regression, Integration, E2E, Smoke, Acceptance Testing and UAT. |
-| **Test Management** | Jira, HP Quality Center, STP, STD, STR, Defect Management and Release Validation. |
-| **Enterprise Systems** | Oracle ERP Cloud implementation, SQL, OTBI, Smart View, system integration and technical troubleshooting. |
-| **DevOps Engineering** | John Bryce professional training, 2026, with hands-on cloud infrastructure, CI/CD and GitOps projects. |
+### Software Quality Assurance
+
+Approximately five years of professional QA experience.
+
+- Functional, Regression, Integration, E2E and Smoke Testing.
+- Acceptance Testing, UAT and Release Validation.
+- Test Planning, Test Execution and Defect Management.
+- STP, STD, STR, Jira and HP Quality Center.
+
+### Enterprise Systems
+
+Oracle ERP Cloud implementation, business process analysis, SQL, OTBI, Smart View, system integration and technical troubleshooting.
+
+### DevOps Engineering
+
+John Bryce professional training — 2026.
+
+Hands-on engineering projects covering cloud infrastructure, automated CI/CD, Kubernetes, GitOps and deployment validation.
 
 ---
 
@@ -200,4 +255,6 @@ Independent business automation project integrating specialized AI agents, analy
 
 Open to **Junior DevOps, Cloud Operations, Deployment Engineering and Build & Release** opportunities in Israel.
 
-[Explore My GitHub Repositories](https://github.com/hatif007?tab=repositories)
+I bring an established software quality background and hands-on DevOps project experience to engineering teams focused on reliable software delivery.
+
+[**Explore My GitHub Repositories →**](https://github.com/hatif007?tab=repositories)
